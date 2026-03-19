@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "moddedmite.enchantdivine.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "target": "DEFAULT",
+  "minVersion": "0.8.3",
+  "mixins": [
+    "ContainerEnchantmentMixin",
+    "GuiEnchantmentMixin",
+    "NetClientHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
